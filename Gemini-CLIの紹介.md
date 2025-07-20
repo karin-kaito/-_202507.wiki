@@ -13,7 +13,7 @@
 
 ## 参考
 * [開発にも運用にも使える「Gemini CLI」が便利すぎてやばい](https://forest.watch.impress.co.jp/docs/serial/aistream/2028156.html)
-    * 全力肯定彼氏くん
+    * LINEチャットボット「全力肯定彼氏くん」をGemini CLIで実験
     * 動画を連番画像に変換する例示あり
 	
 * [【無料公開】Googleの新AIエージェント「Gemini CLI」登場！使い方と基本機能を速報解説](https://chatgpt-lab.com/n/n4ccc9d035cab#7dc3da89-66ac-423d-af6e-cf7e6581ad63)
