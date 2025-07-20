@@ -12,18 +12,17 @@
 
 
 ## 参考
-    * [開発にも運用にも使える「Gemini CLI」が便利すぎてやばい](https://forest.watch.impress.co.jp/docs/serial/aistream/2028156.html)
-        * 全力肯定彼氏くん
-        * 動画を連番画像に変換する例示あり
+* [開発にも運用にも使える「Gemini CLI」が便利すぎてやばい](https://forest.watch.impress.co.jp/docs/serial/aistream/2028156.html)
+    * 全力肯定彼氏くん
+    * 動画を連番画像に変換する例示あり
 	
-   * [【無料公開】Googleの新AIエージェント「Gemini CLI」登場！使い方と基本機能を速報解説](https://chatgpt-lab.com/n/n4ccc9d035cab#7dc3da89-66ac-423d-af6e-cf7e6581ad63)
-        * 複数の画像ファイルの一括変換の例示あり
+* [【無料公開】Googleの新AIエージェント「Gemini CLI」登場！使い方と基本機能を速報解説](https://chatgpt-lab.com/n/n4ccc9d035cab#7dc3da89-66ac-423d-af6e-cf7e6581ad63)
+    * 複数の画像ファイルの一括変換の例示あり
 
-   * [無料で「Gemini 2.5 Pro」が使える！グーグル「Gemini CLI」の使い方を簡単解説](https://ascii.jp/elem/000/004/297/4297141/)
-        * できる事の
-        * 以下の特徴に言及
-            * 日本語での指示
-            * ローカルファイルへのアクセス
-                * システムコマンドの実行
+* [無料で「Gemini 2.5 Pro」が使える！グーグル「Gemini CLI」の使い方を簡単解説](https://ascii.jp/elem/000/004/297/4297141/)
+    * 以下の特徴に言及
+        * 日本語での指示
+        * ローカルファイルへのアクセス
+        * システムコマンドの実行
    * [Gemini CLIとは？Google発AIエージェントの特徴・使い方・メリットを徹底解説](https://weel.co.jp/media/tech/gemini-cli/#index_id14)
-            * Pythonコード生成／ドキュメント作成
+        * Pythonコード生成／ドキュメント作成
