@@ -1,4 +1,4 @@
-## [Home](https://github.com/karin-kaito/-_202507/wiki)
+# テスト作成【NotebookLM + Gemini】
 
 
 ## [Google NotebookLM](https://notebooklm.google/?gad_source=1&gad_campaignid=22706731437&gbraid=0AAAAA-fwSsdBW4w85PeuztPlg-f75-ZHm&gclid=Cj0KCQjwhO3DBhDkARIsANxrhTpzYXYAmKicd8ZTySiTUnUEgQnhkyiOtXakPzsQZGv5eMi2MnXqI3YaAtZiEALw_wcB)
