@@ -1,6 +1,4 @@
-Welcome to the -_202507 wiki!
-# MarkDownのテスト
-## どんな事ができる？
+## Welcome to the -_202507 wiki!
 以下等の学習してみる
 * Markdown
 * github
