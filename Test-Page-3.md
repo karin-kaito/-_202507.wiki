@@ -2,8 +2,11 @@
 
 
 # [Google NotebookLM](https://notebooklm.google/?gad_source=1&gad_campaignid=22706731437&gbraid=0AAAAA-fwSsdBW4w85PeuztPlg-f75-ZHm&gclid=Cj0KCQjwhO3DBhDkARIsANxrhTpzYXYAmKicd8ZTySiTUnUEgQnhkyiOtXakPzsQZGv5eMi2MnXqI3YaAtZiEALw_wcB)
-	1. ①ソースの検索から「ソースを探す」で以下入力し検索結果をインポート
-		基本情報処理試験に関する資料を集めて
+
+1. ①ソースの検索から「ソースを探す」で以下入力し検索結果をインポート
+ 
+***
+基本情報処理試験に関する資料を集めて
 
 	（一度の検索では10件制限ですが、更にソース追加も可）
 	
