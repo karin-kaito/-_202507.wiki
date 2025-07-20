@@ -24,5 +24,5 @@
         * 日本語での指示
         * ローカルファイルへのアクセス
         * システムコマンドの実行
-   * [Gemini CLIとは？Google発AIエージェントの特徴・使い方・メリットを徹底解説](https://weel.co.jp/media/tech/gemini-cli/#index_id14)
-        * Pythonコード生成／ドキュメント作成
+* [Gemini CLIとは？Google発AIエージェントの特徴・使い方・メリットを徹底解説](https://weel.co.jp/media/tech/gemini-cli/#index_id14)
+    * Pythonコード生成／ドキュメント作成
