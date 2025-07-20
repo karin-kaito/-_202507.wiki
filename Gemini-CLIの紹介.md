@@ -4,12 +4,11 @@
 
     * 注意
         * Tools for Native Modulesのチェックは入れない
-          __多数ツールインストール回避
+          _多数ツールインストール回避_
         * セキュリティエラー時はスクリプト実行ポリシーを変更
-          __手順に記載あり
+          _手順に記載あり_
     * 参考
-        * Node.jsインストール： https://nodejs.org/ja
-
+        * Node.jsインストール： <img width="206" height="26" alt="image" src="https://github.com/user-attachments/assets/4dba477e-4bab-4787-a49f-5072d6d80efe" />
 ## 参考
     * [開発にも運用にも使える「Gemini CLI」が便利すぎてやばい](https://forest.watch.impress.co.jp/docs/serial/aistream/2028156.html)
         * 全力肯定彼氏くん
