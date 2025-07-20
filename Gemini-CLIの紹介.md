@@ -1,10 +1,9 @@
  ## インストール
-* 手順：
-        * 【初心者向け】WindowsでGemini CLIを使ってみよう！インストールから使い方まで徹底解説
+* 手順
+    * [【初心者向け】WindowsでGemini CLIを使ってみよう！インストールから使い方まで徹底解説](https://gaprot.jp/2025/07/01/gemini-cli-windows-install-guide/)
 
-
-        * 注意
-            * Tools for Native Modulesのチェックは入れない
+    * 注意
+        * Tools for Native Modulesのチェックは入れない
                 ** 多数ツールインストール回避 **
         * セキュリティエラー時はスクリプト実行ポリシーを変更
                 ** 手順に記載あり **
