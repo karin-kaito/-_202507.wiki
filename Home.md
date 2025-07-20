@@ -1,5 +1,4 @@
 ## Welcome to the -_202507 wiki!
-# Home
 以下等の学習してみる
 * Markdown
 * github
